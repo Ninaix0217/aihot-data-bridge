@@ -1,11 +1,11 @@
 {
   "schema_version": "aihot-bridge/v1",
-  "generated_at": "2026-10-25T09:26:52.702498Z",
+  "generated_at": "2026-10-25T09:44:04.181040Z",
   "window": {
     "type": "rolling_candidate",
     "hours": 30,
-    "from": "2026-10-24T03:26:47.384837Z",
-    "to": "2026-10-25T09:26:47.384837Z"
+    "from": "2026-10-24T03:44:01.240662Z",
+    "to": "2026-10-25T09:44:01.240662Z"
   },
   "coverage": {
     "selected": {
@@ -17,7 +17,7 @@
     "all": {
       "status": "ok",
       "source": "api",
-      "items": 136,
+      "items": 137,
       "error": null
     },
     "paper": {
@@ -40,8 +40,8 @@
     }
   },
   "summary": {
-    "raw_items": 161,
-    "deduplicated_items": 143
+    "raw_items": 162,
+    "deduplicated_items": 144
   },
   "items": [
     {
@@ -98,6 +98,32 @@
         "attribution": {
           "name": "AIHOT",
           "url": "https://aihot.news/items/imgp55zxmw4jugt1a29ap9yo1"
+        }
+      }
+    },
+    {
+      "id": "b1tweepc7dzyhb0cvl5pid08i",
+      "item_type": "item",
+      "category": "industry",
+      "title": "软银孙正义计划在马来西亚投资 500 亿美元，押注 AI 与数据中心",
+      "description": "马来西亚总理安瓦尔宣布，软银集团创办人兼社长孙正义计划在马来西亚投资 500 亿美元，涉及 AI、新兴技术和数据中心等领域。安瓦尔称，孙正义已选定砂拉越、古晋及马来西亚半岛地区作为投资地点，双方已于 20 日举行线上会议讨论相关事宜。",
+      "original_url": "https://www.ithome.com/1/017/637.htm",
+      "aihot_url": "https://aihot.news/items/b1tweepc7dzyhb0cvl5pid08i",
+      "published_at": "2026-10-25T09:17:05.087Z",
+      "collected_at": "2026-10-25T09:37:10.891Z",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "source_channels": [
+        "all"
+      ],
+      "metadata": {
+        "original_title": "软银孙正义计划在马来西亚投资 500 亿美元，押注 AI、数据中心",
+        "score": 42,
+        "selected": false,
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/items/b1tweepc7dzyhb0cvl5pid08i"
         }
       }
     },
