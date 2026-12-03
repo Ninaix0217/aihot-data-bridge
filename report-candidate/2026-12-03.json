@@ -1,11 +1,11 @@
 {
   "schema_version": "aihot-bridge/v1",
-  "generated_at": "2026-12-03T04:22:37.326580Z",
+  "generated_at": "2026-12-03T04:48:58.315093Z",
   "window": {
     "type": "rolling_candidate",
     "hours": 30,
-    "from": "2026-12-01T22:22:32.567073Z",
-    "to": "2026-12-03T04:22:32.567073Z"
+    "from": "2026-12-01T22:48:50.348221Z",
+    "to": "2026-12-03T04:48:50.348221Z"
   },
   "coverage": {
     "selected": {
@@ -17,7 +17,7 @@
     "all": {
       "status": "ok",
       "source": "api",
-      "items": 317,
+      "items": 316,
       "error": null
     },
     "paper": {
@@ -40,8 +40,8 @@
     }
   },
   "summary": {
-    "raw_items": 369,
-    "deduplicated_items": 324
+    "raw_items": 368,
+    "deduplicated_items": 323
   },
   "items": [
     {
@@ -520,6 +520,108 @@
         "attribution": {
           "name": "AIHOT",
           "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx"
+        }
+      }
+    },
+    {
+      "id": "vm27xk27v98260dsvt1cfi18b",
+      "item_type": "item",
+      "category": "industry",
+      "title": "四川航空用豆包大模型重做95378热线，AI日均独立办结1500通来电",
+      "description": "四川航空与火山引擎用豆包实时语音模型重做的95378智能客服已正式运行，在日均1.2万通来电中约1500通由AI独立办结，处理率15%。系统可同时承接60路来电，支持中英文及13种国内方言，并采用本地化部署与受控生成架构降低模型幻觉风险。川航计划将AI独立办结率提升至40%以上。",
+      "original_url": "https://mp.weixin.qq.com/s/Ak3MR9N1OaO2JIyRr5s0eQ",
+      "aihot_url": "https://aihot.news/items/vm27xk27v98260dsvt1cfi18b",
+      "published_at": "2026-12-03T04:37:33.000Z",
+      "collected_at": "2026-12-03T04:42:30.435Z",
+      "source": {
+        "name": "公众号：火山引擎"
+      },
+      "source_channels": [
+        "all"
+      ],
+      "metadata": {
+        "score": 43,
+        "selected": false,
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/items/vm27xk27v98260dsvt1cfi18b"
+        }
+      }
+    },
+    {
+      "id": "jb4ucdupsue7y63accveuw0ft",
+      "item_type": "item",
+      "category": "ai-products",
+      "title": "豆包工作向企业开放“AI 同事”团队智能体",
+      "description": "豆包工作 12 月 3 日宣布向企业客户正式开放“AI 同事”功能，企业可在飞书中创建团队共用的 AI 智能体，以独立身份参与协作、执行任务，开通后可获赠 14 天免费试用额度。",
+      "original_url": "https://www.ithome.com/1/036/224.htm",
+      "aihot_url": "https://aihot.news/items/jb4ucdupsue7y63accveuw0ft",
+      "published_at": "2026-12-03T04:06:27.787Z",
+      "collected_at": "2026-12-03T04:41:19.698Z",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "source_channels": [
+        "all"
+      ],
+      "metadata": {
+        "original_title": "豆包工作向企业开放“AI 同事”，支持团队共用智能体、协同开展工作",
+        "score": 53,
+        "selected": false,
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/items/jb4ucdupsue7y63accveuw0ft"
+        }
+      }
+    },
+    {
+      "id": "k81augslciestqo1eb6eqnu94",
+      "item_type": "item",
+      "category": "industry",
+      "title": "OPPO 与阿里巴巴深化 AI 战略合作，小布助手已支持调用支付宝 200 项服务",
+      "description": "OPPO 与阿里巴巴宣布进一步深化 AI 战略合作，双方将在个人智能体、生态及企业应用等领域展开探索，共建开放的终端 AI 应用生态。OPPO 基于 A2A 打通支付宝、飞猪、高德等应用，小布助手已支持调用支付宝 200 项服务。",
+      "original_url": "https://www.ithome.com/1/036/223.htm",
+      "aihot_url": "https://aihot.news/items/k81augslciestqo1eb6eqnu94",
+      "published_at": "2026-12-03T04:01:15.830Z",
+      "collected_at": "2026-12-03T04:41:19.707Z",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "source_channels": [
+        "all"
+      ],
+      "metadata": {
+        "score": 47,
+        "selected": false,
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/items/k81augslciestqo1eb6eqnu94"
+        }
+      }
+    },
+    {
+      "id": "qs51ogzntjt74bpkarjnaycut",
+      "item_type": "item",
+      "category": "opinion",
+      "title": "微软苏莱曼称 AI 聊天机器人没有意识，只是预测下一个词元",
+      "description": "微软 AI 负责人穆斯塔法·苏莱曼在采访中表示，Copilot、ChatGPT 和 Claude 等聊天机器人不具备意识、感受或痛苦，其情感表达只是基于大量人类文本训练来预测下一个词元，判断意识的关键在于能否真正体验痛苦，而 AI 本质是矩阵运算。",
+      "original_url": "https://www.ithome.com/1/036/222.htm",
+      "aihot_url": "https://aihot.news/items/qs51ogzntjt74bpkarjnaycut",
+      "published_at": "2026-12-03T03:58:51.510Z",
+      "collected_at": "2026-12-03T04:41:19.714Z",
+      "source": {
+        "name": "IT之家·人工智能"
+      },
+      "source_channels": [
+        "all"
+      ],
+      "metadata": {
+        "original_title": "“别把 AI 当人”：微软苏莱曼称聊天机器人没有意识，只是在预测下一个词",
+        "score": 56,
+        "selected": false,
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/items/qs51ogzntjt74bpkarjnaycut"
         }
       }
     },
@@ -8241,136 +8343,6 @@
         "attribution": {
           "name": "AIHOT",
           "url": "https://aihot.news/items/gj2vfzvzww33glx91hvsg67xm"
-        }
-      }
-    },
-    {
-      "id": "gp5vgb9bf1kyc1399ozdogodl",
-      "item_type": "item",
-      "category": "opinion",
-      "title": "Andrew Ng 转发：Amazon 发布开源权重模型 Ergo",
-      "description": "Andrew Ng 转发并称赞 Amazon 发布新的开源模型 Ergo，称其为开放权重模型运动的重要一步。Ergo 是 1.1 万亿参数的 MoE 模型，每个 token 激活 550 亿参数，可微调、修改并集成到商业产品中，可运行在自己的硬件或 Bedrock 上。",
-      "original_url": "https://x.com/AndrewYNg/status/2127895067151225017",
-      "aihot_url": "https://aihot.news/items/gp5vgb9bf1kyc1399ozdogodl",
-      "published_at": "2026-12-01T22:38:13.000Z",
-      "collected_at": "2026-12-01T23:08:26.263Z",
-      "source": {
-        "name": "X：Andrew Ng（DeepLearning.AI 创始人） (@AndrewYNg)"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "A great step for the open weight model movement!",
-        "score": 67,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/gp5vgb9bf1kyc1399ozdogodl"
-        }
-      }
-    },
-    {
-      "id": "bu0886xv31vq460hqjs4cw0mx",
-      "item_type": "item",
-      "category": "tip",
-      "title": "Gemini 4 Carbon 日常声音做音乐",
-      "description": "Alexander Chen 的 Everytone\nhttps://x.com/alexanderchen/status/2120273077707985018",
-      "original_url": "https://x.com/antigravity/status/2127893306587676820",
-      "aihot_url": "https://aihot.news/items/bu0886xv31vq460hqjs4cw0mx",
-      "published_at": "2026-12-01T22:31:13.000Z",
-      "collected_at": "2026-12-01T22:37:22.756Z",
-      "source": {
-        "name": "X：Google Antigravity (@antigravity)"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "Everytone by Alexander Chen",
-        "score": 48,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/bu0886xv31vq460hqjs4cw0mx"
-        }
-      }
-    },
-    {
-      "id": "ggc5pum8i0io0a3i00ym5ryh5",
-      "item_type": "item",
-      "category": "tip",
-      "title": "Google Antigravity 重提用 Gemini 4 Hydrogen 维护代码库的演示",
-      "description": "Google Antigravity 再次分享了用 Gemini 4 Hydrogen 维护代码库的演示。演示和模型上线消息都来自它在 11 月 13 日发布的原帖。",
-      "original_url": "https://x.com/antigravity/status/2127893300874977416",
-      "aihot_url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
-      "published_at": "2026-12-01T22:31:11.000Z",
-      "collected_at": "2026-12-01T22:37:22.772Z",
-      "source": {
-        "name": "X：Google Antigravity (@antigravity)"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "Gemini 4 Hydrogen for Code Maintenance",
-        "score": 68,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5"
-        }
-      }
-    },
-    {
-      "id": "x541z6abzxjtby4a45af761l7",
-      "item_type": "item",
-      "category": "ai-products",
-      "title": "Google Antigravity 界面全新改版，面向多智能体并行编排",
-      "description": "Google Antigravity 团队发布全新设计的界面，称从零重建 UI，将其打造成编排多个智能体并行工作的界面，提供即时可见性和完整控制。作者还链接了完整改版拆解内容。",
-      "original_url": "https://x.com/antigravity/status/2127893295208480889",
-      "aihot_url": "https://aihot.news/items/x541z6abzxjtby4a45af761l7",
-      "published_at": "2026-12-01T22:31:10.000Z",
-      "collected_at": "2026-12-01T22:37:22.788Z",
-      "source": {
-        "name": "X：Google Antigravity (@antigravity)"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "Google Antigravity, Redesigned",
-        "score": 52,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/x541z6abzxjtby4a45af761l7"
-        }
-      }
-    },
-    {
-      "id": "ite5j7e7c0m1iw9o9vm8ep4vv",
-      "item_type": "item",
-      "category": "industry",
-      "title": "NVIDIA 的 Justin Boitano：为安全可靠的智能体构建技术基础",
-      "description": "NVIDIA 企业业务副总裁 Justin Boitano 在 GTC 华盛顿特区大会上表示，需为智能体重构整个技术栈。NVIDIA 主导的 OpenShell 安全运行时已捐给 CNCF，Anthropic 用它把自托管 Claude Managed Agents 接入企业管控。他还宣布 Groq 3 LPX 可将智能体安全模型性能提升至多 20 倍，CrowdStrike 正评估该架构。",
-      "original_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-      "aihot_url": "https://aihot.news/items/ite5j7e7c0m1iw9o9vm8ep4vv",
-      "published_at": "2026-12-01T22:23:50.000Z",
-      "collected_at": "2026-12-01T22:24:28.500Z",
-      "source": {
-        "name": "NVIDIA Blog（RSS）"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-        "score": 45,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/ite5j7e7c0m1iw9o9vm8ep4vv"
         }
       }
     },
