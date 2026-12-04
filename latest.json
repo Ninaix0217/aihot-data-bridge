@@ -1,11 +1,11 @@
 {
   "schema_version": "aihot-bridge/v1",
-  "generated_at": "2026-12-04T05:36:39.170919Z",
+  "generated_at": "2026-12-04T05:50:53.991053Z",
   "window": {
     "type": "rolling_candidate",
     "hours": 30,
-    "from": "2026-12-02T23:36:31.206928Z",
-    "to": "2026-12-04T05:36:31.206928Z"
+    "from": "2026-12-02T23:50:44.412623Z",
+    "to": "2026-12-04T05:50:44.412623Z"
   },
   "coverage": {
     "selected": {
@@ -17,7 +17,7 @@
     "all": {
       "status": "ok",
       "source": "api",
-      "items": 309,
+      "items": 306,
       "error": null
     },
     "paper": {
@@ -40,8 +40,8 @@
     }
   },
   "summary": {
-    "raw_items": 366,
-    "deduplicated_items": 316
+    "raw_items": 363,
+    "deduplicated_items": 313
   },
   "items": [
     {
@@ -1023,6 +1023,32 @@
         "attribution": {
           "name": "AIHOT",
           "url": "https://aihot.news/items/grxht1poiqq0xtcupk6fhlmdw"
+        }
+      }
+    },
+    {
+      "id": "zquigc9qpy235s7mfwqc5kzf6",
+      "item_type": "item",
+      "category": "ai-models",
+      "title": "蚂蚁 inclusionAI 发布 SingVL-27B GGUF 量化版本",
+      "description": "蚂蚁 inclusionAI 在 HuggingFace 发布 SingVL-27B 的 GGUF 版本，这是基于 Qwen3.5 的 27B 参数多模态决策模型，可对文本或 JSON 及最多四张图片回答命名问题。",
+      "original_url": "https://huggingface.co/inclusionAI/SingVL_S1_27B_GGUF",
+      "aihot_url": "https://aihot.news/items/zquigc9qpy235s7mfwqc5kzf6",
+      "published_at": "2026-12-04T03:37:01.000Z",
+      "collected_at": "2026-12-04T05:40:27.976Z",
+      "source": {
+        "name": "蚂蚁 inclusionAI：HuggingFace 新模型"
+      },
+      "source_channels": [
+        "all"
+      ],
+      "metadata": {
+        "original_title": "inclusionAI/SingVL_S1_27B_GGUF",
+        "score": 47,
+        "selected": false,
+        "attribution": {
+          "name": "AIHOT",
+          "url": "https://aihot.news/items/zquigc9qpy235s7mfwqc5kzf6"
         }
       }
     },
@@ -8070,110 +8096,6 @@
         "attribution": {
           "name": "AIHOT",
           "url": "https://aihot.news/items/cmybi2wjpgdtk45u3upal2ntl"
-        }
-      }
-    },
-    {
-      "id": "uevd6903bnzo938ugp1224d3n",
-      "item_type": "item",
-      "category": "industry",
-      "title": "OpenAI 与 SpaceX 达成新协议，包括 Astra 在内的模型将进入 Build（原 Cursor）",
-      "description": "OpenAI 官宣与 SpaceX 团队达成新协议，将 OpenAI 模型（包括 Astra）带入 @Build（原 Cursor）。双方称已取得重要技术进展，使其模型能继续在这个开发者日常使用的工具中保持可用。",
-      "original_url": "https://x.com/OpenAI/status/2128275305320399293",
-      "aihot_url": "https://aihot.news/items/uevd6903bnzo938ugp1224d3n",
-      "published_at": "2026-12-02T23:49:08.000Z",
-      "collected_at": "2026-12-03T00:18:47.663Z",
-      "source": {
-        "name": "X：OpenAI (@OpenAI)"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Ast...",
-        "score": 51,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/uevd6903bnzo938ugp1224d3n"
-        }
-      }
-    },
-    {
-      "id": "o1b7d0ty5hqvyklgn9keeppvl",
-      "item_type": "item",
-      "category": "ai-products",
-      "title": "fal 上线 LTX 2.5 合成模型",
-      "description": "@ltx_io 合成：https://fal.ai/models/lightricks/ltx-2.5/compositing?utm_campaign=ltx_2_5&utm_source=x&utm_medium=social&utm_content=fal_ltx_2_5_compositing_v1",
-      "original_url": "https://x.com/fal/status/2128274900032925969",
-      "aihot_url": "https://aihot.news/items/o1b7d0ty5hqvyklgn9keeppvl",
-      "published_at": "2026-12-02T23:47:32.000Z",
-      "collected_at": "2026-12-03T00:16:45.929Z",
-      "source": {
-        "name": "X：fal (@fal)"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "@ltx_io Compositing: https://fal.ai/models/lightricks/ltx-2.5/compositing?utm_campaign=ltx_2_5&utm_source=x&utm_medium=social&utm_content...",
-        "score": 41,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/o1b7d0ty5hqvyklgn9keeppvl"
-        }
-      }
-    },
-    {
-      "id": "tk6ixxc9tcdac1lleraz0e9ex",
-      "item_type": "item",
-      "category": "ai-products",
-      "title": "fal 上线 LTX 2.5 Compositing，让 3D 资产融入实拍画面",
-      "description": "LTX 团队发布 LTX 2.5 Compositing，并已上架 fal 平台。该功能可把用户资产放置并跟踪到视频中，自动匹配素材的光照、颜色、阴影和反射，让 3D 渲染看起来像实拍画面的一部分。",
-      "original_url": "https://x.com/fal/status/2128274897793069136",
-      "aihot_url": "https://aihot.news/items/tk6ixxc9tcdac1lleraz0e9ex",
-      "published_at": "2026-12-02T23:47:31.000Z",
-      "collected_at": "2026-12-03T00:16:45.944Z",
-      "source": {
-        "name": "X：fal (@fal)"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "The @ltx_io team just released LTX 2.5 Compositing, and it's now on fal.",
-        "score": 60,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/tk6ixxc9tcdac1lleraz0e9ex"
-        }
-      }
-    },
-    {
-      "id": "o3h4qzbsgwf397zxxg2e78a72",
-      "item_type": "item",
-      "category": "ai-products",
-      "title": "Cursor 宣布 Grok Build 接入 OpenAI 模型",
-      "description": "OpenAI 模型现已在 Grok Build 中可用，包括整个 GPT 6 系列模型（Astra、Sol 6.2）。\n\n我们致力于支持多种第三方模型，让你可以自由选择使用什么。",
-      "original_url": "https://x.com/build/status/2128274521883054094",
-      "aihot_url": "https://aihot.news/items/o3h4qzbsgwf397zxxg2e78a72",
-      "published_at": "2026-12-02T23:46:02.000Z",
-      "collected_at": "2026-12-03T00:16:45.742Z",
-      "source": {
-        "name": "X：Cursor (@build)"
-      },
-      "source_channels": [
-        "all"
-      ],
-      "metadata": {
-        "original_title": "OpenAI models will now be available in Grok Build, including the entire GPT 6 family of models (Astra, Sol 6.2).",
-        "score": 44,
-        "selected": false,
-        "attribution": {
-          "name": "AIHOT",
-          "url": "https://aihot.news/items/o3h4qzbsgwf397zxxg2e78a72"
         }
       }
     },
